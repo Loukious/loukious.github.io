@@ -95,6 +95,8 @@ export const getSanitizedConfig = (
             experience.from ||
             experience.to,
         ) || [],
+      recognitions:
+        config?.recognitions?.filter((recognition) => recognition.title) || [],
       certifications:
         config?.certifications?.filter(
           (certification) =>

@@ -91,6 +91,38 @@ const CONFIG = {
       companyLink: 'https://www.clevory.com/',
     },
   ],
+  recognitions: [
+    {
+      title: 'Nokia Security Hall of Fame',
+      date: 'August 2026',
+      description: 'Recognized in Nokia’s coordinated vulnerability disclosure Hall of Fame.',
+      links: [
+        {
+          label: 'View recognition',
+          url: 'https://www.nokia.com/we-are-nokia/security/products/cvd/hall-of-fame/#:~:text=Wael%20Hasnaoui',
+        },
+      ],
+    },
+    {
+      title: 'Kali Linux – Open Source Contributor',
+      date: '2026',
+      description: 'Recognized for QCACLD-3.0 wireless injection support across devices and KernelSU support in Kali NetHunter.',
+      links: [
+        {
+          label: '2026.1 Release',
+          url: 'https://www.kali.org/blog/kali-linux-2026-1-release/#:~:text=%40Loukious',
+        },
+        {
+          label: '2026.2 Release',
+          url: 'https://www.kali.org/blog/kali-linux-2026-2-release/#:~:text=%40Loukious',
+        },
+        {
+          label: '2026.3 Release',
+          url: 'https://www.kali.org/blog/kali-linux-2026-3-release/#:~:text=%40Loukious',
+        },
+      ],
+    },
+  ],
   certifications: [
     {
       name: 'CEH – Certified Ethical Hacker',

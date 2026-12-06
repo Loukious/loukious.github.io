@@ -230,6 +230,13 @@ interface Certification {
   link?: string;
 }
 
+interface Recognition {
+  title: string;
+  date?: string;
+  description?: string;
+  links?: Array<{ label: string; url: string }>;
+}
+
 interface Education {
   institution?: string;
   degree?: string;
@@ -351,6 +358,11 @@ interface Config {
    * Certifications list
    */
   certifications?: Array<Certification>;
+
+  /**
+   * Honors and recognition list
+   */
+  recognitions?: Array<Recognition>;
 
   /**
    * Education list

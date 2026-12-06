@@ -84,6 +84,13 @@ export interface SanitizedCertification {
   link?: string;
 }
 
+export interface SanitizedRecognition {
+  title: string;
+  date?: string;
+  description?: string;
+  links?: Array<{ label: string; url: string }>;
+}
+
 export interface SanitizedEducation {
   institution?: string;
   degree?: string;
@@ -134,6 +141,7 @@ export interface SanitizedConfig {
   experiences: Array<SanitizedExperience>;
   educations: Array<SanitizedEducation>;
   certifications: Array<SanitizedCertification>;
+  recognitions: Array<SanitizedRecognition>;
   publications: Array<SanitizedPublication>;
   googleAnalytics: SanitizedGoogleAnalytics;
   hotjar: SanitizedHotjar;
