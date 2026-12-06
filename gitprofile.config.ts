@@ -93,6 +93,16 @@ const CONFIG = {
   ],
   recognitions: [
     {
+      title: 'Epic Games – $10,000 Bug Bounty',
+      description: 'Awarded $10,000 for identifying and responsibly disclosing a security vulnerability to Epic Games through HackerOne.',
+      links: [
+        {
+          label: 'HackerOne Profile',
+          url: 'https://hackerone.com/loukious',
+        },
+      ],
+    },
+    {
       title: 'Nokia Security Hall of Fame',
       date: 'August 2026',
       description: 'Recognized in Nokia’s coordinated vulnerability disclosure Hall of Fame.',
