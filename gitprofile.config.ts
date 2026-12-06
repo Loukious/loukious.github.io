@@ -70,6 +70,13 @@ const CONFIG = {
   ],
   experiences: [
     {
+      company: 'MedFlow',
+      position: 'Offensive Cybersecurity & AI Intern',
+      from: 'Jun 2026',
+      to: 'Aug 2027',
+      companyLink: '',
+    },
+    {
       company: 'SAGEMCOM',
       position: 'Software Developer',
       from: 'Jan 2024',
