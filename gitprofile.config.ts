@@ -86,6 +86,12 @@ const CONFIG = {
   ],
   certifications: [
     {
+      name: 'CEH – Certified Ethical Hacker',
+      body: 'EC-Council',
+      year: 'December 2026',
+      link: 'https://aspen.eccouncil.org/verify',
+    },
+    {
       name: 'CRTP – Certified Red Team Professional',
       body: 'Altered Security',
       year: 'April 2026',
